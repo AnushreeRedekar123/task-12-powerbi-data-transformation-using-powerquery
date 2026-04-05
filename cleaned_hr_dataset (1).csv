@@ -1,0 +1,21 @@
+EmployeeID,Name,Age,Department,Salary,Experience,Gender,Attrition,PerformanceScore,Age_Group,Salary_Band
+E1000,Alice Smith,29,Sales,50000.0,2,Female,No,3,<30,Low
+E1001,Bob Jones,34,Hr,52000.0,5,Male,Yes,4,30-39,Medium
+E1002,Charlie Ray,45,It,60000.0,10,Male,No,5,40+,High
+E1003,David Lee,28,Finance,48000.0,1,Male,No,2,<30,Low
+E1004,Eva Green,39,Sales,55000.0,7,Female,Yes,4,30-39,Medium
+E1005,Frank Hall,41,Hr,51000.0,8,Male,No,3,40+,Low
+E1006,Grace Kim,33,It,62000.0,6,Female,No,5,30-39,High
+E1007,Helen Troy,27,Finance,47000.0,2,Female,Yes,2,<30,Low
+E1008,Ivan Lee,36,Sales,53000.0,4,Male,No,4,30-39,Medium
+E1009,Judy Chen,42,Hr,54000.0,9,Female,No,3,40+,Medium
+E1010,Kevin Wu,31,It,61000.0,5,Male,Yes,5,30-39,High
+E1011,Linda Park,30,Finance,49000.0,3,Female,No,2,30-39,Low
+E1012,Mike Brown,38,Sales,56000.0,7,Male,No,4,30-39,High
+E1013,Nancy Drew,44,Hr,50000.0,11,Female,Yes,4,40+,Low
+E1014,Oscar Wilde,26,It,63000.0,1,Male,No,5,<30,High
+E1015,Paula Dean,35,Finance,49500.0,4,Female,No,3,30-39,Low
+E1016,Quincy Adams,40,Sales,57000.0,6,Male,Yes,4,40+,High
+E1017,Rachel Zane,43,Unknown,53000.0,8,Female,No,3,40+,Medium
+E1018,Steve Jobs,37,Hr,51500.0,3,Male,Yes,5,30-39,Medium
+E1019,Tony Stark,32,It,60500.0,10,Male,No,4,30-39,High

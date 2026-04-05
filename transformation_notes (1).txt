@@ -1,0 +1,14 @@
+Transformation Notes for Task 12 - Power BI Power Query:
+
+1. Removed duplicate rows based on all columns.
+2. Renamed column headers to use underscores instead of spaces.
+3. Standardized 'Name' and 'Department' columns to title case.
+4. Filled missing values:
+   - 'Department': Replaced missing values with 'Unknown'.
+   - 'Salary': Replaced missing values with median salary.
+5. Changed data types:
+   - 'Age', 'Salary', 'Experience', 'PerformanceScore' set to numeric types.
+6. Created conditional columns:
+   - 'Age_Group': Binned into '<30', '30-39', '40+'.
+   - 'Salary_Band': Tertile-based binning into 'Low', 'Medium', 'High'.
+7. Final dataset is ready for Power BI dashboarding.

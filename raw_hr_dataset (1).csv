@@ -1,0 +1,22 @@
+EmployeeID,Name,Age,Department,Salary,Experience,Gender,Attrition,PerformanceScore
+E1000,Alice Smith,29,Sales,50000.0,2,Female,No,3
+E1001,bob jones,34,HR,52000.0,5,Male,Yes,4
+E1002,Charlie Ray,45,IT,60000.0,10,Male,No,5
+E1003,David Lee,28,Finance,48000.0,1,Male,No,2
+E1004,Eva Green,39,Sales,55000.0,7,Female,Yes,4
+E1005,frank hall,41,hr,51000.0,8,Male,No,3
+E1006,Grace Kim,33,IT,62000.0,6,Female,No,5
+E1007,helen troy,27,finance,47000.0,2,Female,Yes,2
+E1008,Ivan Lee,36,Sales,53000.0,4,Male,No,4
+E1009,Judy Chen,42,HR,54000.0,9,Female,No,3
+E1010,Kevin Wu,31,IT,61000.0,5,Male,Yes,5
+E1011,linda park,30,Finance,49000.0,3,Female,No,2
+E1012,Mike Brown,38,Sales,56000.0,7,Male,No,4
+E1013,nancy drew,44,HR,50000.0,11,Female,Yes,4
+E1014,Oscar Wilde,26,IT,63000.0,1,Male,No,5
+E1015,paula dean,35,Finance,49500.0,4,Female,No,3
+E1016,Quincy Adams,40,Sales,57000.0,6,Male,Yes,4
+E1017,rachel zane,43,,,8,Female,No,3
+E1018,Steve Jobs,37,HR,51500.0,3,Male,Yes,5
+E1019,tony stark,32,IT,60500.0,10,Male,No,4
+E1005,frank hall,41,hr,51000.0,8,Male,No,3
